@@ -15,6 +15,7 @@ export function SiteFooter() {
       title: f.product,
       items: [
         { label: f.links.download, href: '/download' },
+        { label: f.links.apps, href: '/a' },
         { label: f.links.screenshots, href: '/#screenshots' },
         { label: f.links.releaseNotes, href: links.releases },
       ],

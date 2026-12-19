@@ -1,8 +1,6 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Roboto, Space_Grotesk } from 'next/font/google'
-import { SiteHeader } from '@/components/site/site-header'
-import { SiteFooter } from '@/components/site/site-footer'
 import { I18nProvider } from '@/components/i18n/i18n-provider'
 import { localeDir, localeTags, locales } from '@/i18n/config'
 import { initI18n } from '@/i18n/server'
@@ -60,9 +58,7 @@ export default async function RootLayout({ children, params }: LayoutProps<'/[lo
     <html lang={localeTags[locale]} dir={localeDir(locale)} className={`${roboto.variable} ${spaceGrotesk.variable}`}>
       <body className="flex min-h-svh flex-col antialiased">
         <I18nProvider locale={locale} messages={m}>
-          <SiteHeader />
-          <main className="flex-1">{children}</main>
-          <SiteFooter />
+          {children}
         </I18nProvider>
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>

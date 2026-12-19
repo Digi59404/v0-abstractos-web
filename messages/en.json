@@ -59,7 +59,8 @@
       "ethos": "Our Ethos",
       "roadmap": "Roadmap",
       "designs": "Design repository",
-      "forums": "Forums"
+      "forums": "Forums",
+      "apps": "Apps"
     },
     "legal": "© {year} Abstract Studio. Linux is a registered trademark of Linus Torvalds.",
     "build": "AbstractOS {version} {codename} · {channel}"
@@ -620,6 +621,139 @@
       "placeholder": "Search documentation…",
       "empty": "No pages found.",
       "groupHeading": "{section} · {group}"
+    }
+  },
+  "apps": {
+    "meta": {
+      "title": "Apps",
+      "description": "First-party AbstractOS apps — Exposition, Turbine, Files and Disk Utility — with downloads for every platform they support.",
+      "appTitle": "{name} — {tagline}"
+    },
+    "index": {
+      "eyebrow": "Apps",
+      "title": "The apps that ship with <accent>AbstractOS</accent>",
+      "description": "Most of them also run on the computer or phone you already own. Download them, inspect what is inside them, and read the source.",
+      "view": "View {name}"
+    },
+    "platforms": {
+      "linux": "Linux",
+      "windows": "Windows",
+      "macos": "macOS",
+      "ios": "iPhone",
+      "android": "Android"
+    },
+    "page": {
+      "version": "Version {version}",
+      "availableOn": "Available on",
+      "downloadFor": "Download for {platform}",
+      "allDownloads": "All downloads",
+      "downloadsEyebrow": "Downloads",
+      "downloadsTitle": "Get {name}",
+      "downloadsDescription": "Every build comes from the same signed release. Pick the platform you are on.",
+      "yourDevice": "Your device",
+      "format": "Format",
+      "architecture": "Architecture",
+      "size": "Size",
+      "download": "Download",
+      "downloadLabel": "Download {name} for {platform}",
+      "notAvailable": "Not available for {platforms} yet.",
+      "featuresTitle": "Highlights",
+      "sbom": {
+        "eyebrow": "Supply chain",
+        "title": "Software Bill of Materials",
+        "description": "A machine-readable inventory of every component and license inside this release, so you can audit exactly what you are installing.",
+        "format": "Format",
+        "release": "Release",
+        "generated": "Generated",
+        "view": "View SBOM",
+        "viewLabel": "View the {name} Software Bill of Materials",
+        "unavailable": "The SBOM for this release has not been published yet."
+      },
+      "docs": "Read the docs",
+      "source": "Source code",
+      "newTab": "(opens in a new tab)"
+    },
+    "items": {
+      "exposition": {
+        "name": "Exposition",
+        "tagline": "The app store for AbstractOS",
+        "description": "Discover, install and update apps. Every app is sandboxed, lists its permissions before you install, and updates quietly in the background.",
+        "screenshotAlt": "Exposition app store showing featured and popular apps",
+        "features": [
+          {
+            "title": "Sandboxed by default",
+            "description": "Apps only reach the files, devices and network you allow."
+          },
+          {
+            "title": "Permissions up front",
+            "description": "See what an app may request before you select Get."
+          },
+          {
+            "title": "Silent updates",
+            "description": "Updates install in the background and never interrupt your work."
+          }
+        ]
+      },
+      "turbine": {
+        "name": "Turbine",
+        "tagline": "The fast and private web browser",
+        "description": "Turbine blocks known trackers and third-party cookies out of the box, and syncs tabs and bookmarks end-to-end encrypted across every device.",
+        "screenshotAlt": "Turbine browser start page with pinned sites over an ocean wallpaper",
+        "features": [
+          {
+            "title": "Tracker blocking",
+            "description": "Standard protection is on from the first launch, with no setup."
+          },
+          {
+            "title": "Encrypted sync",
+            "description": "Tabs, history and bookmarks follow you, readable only by you."
+          },
+          {
+            "title": "Per-site control",
+            "description": "Relax protection for a single site from the shield in the address bar."
+          }
+        ]
+      },
+      "files": {
+        "name": "Files",
+        "tagline": "Browse, organize and sync your documents",
+        "description": "Recent files, cloud storage, documents and downloads in one calm view — with the same layout on a phone, a tablet or a desktop.",
+        "screenshotAlt": "Files app showing recent documents and folders",
+        "features": [
+          {
+            "title": "One view for everything",
+            "description": "Local folders and cloud accounts side by side."
+          },
+          {
+            "title": "Adaptive layout",
+            "description": "A sidebar on desktop, a bottom bar on phones, same muscle memory."
+          },
+          {
+            "title": "Fast search",
+            "description": "Find files by name or contents as you type."
+          }
+        ]
+      },
+      "disk-utility": {
+        "name": "Disk Utility",
+        "tagline": "Create installers and manage drives",
+        "description": "Write any .iso or .img file to a USB drive and verify it afterwards. Use it to make an AbstractOS installer from the computer you already have.",
+        "screenshotAlt": "Disk Utility writing an image to a USB drive",
+        "features": [
+          {
+            "title": "Write and verify",
+            "description": "Checks the SHA-256 checksum automatically when writing finishes."
+          },
+          {
+            "title": "Safe by design",
+            "description": "Only removable drives are offered, so your system disk is never at risk."
+          },
+          {
+            "title": "Cross-platform",
+            "description": "Make an AbstractOS USB installer from Linux, Windows or macOS."
+          }
+        ]
+      }
     }
   }
 }
