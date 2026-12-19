@@ -29,8 +29,7 @@ export type AppProduct = {
   tile: string
   version: string
   screenshot: string
-  /** Omit until the app has user docs. */
-  docsHref?: string
+  docsHref: string
   sourceUrl: string
   /** Only list the platforms the app actually ships on. */
   downloads: Partial<Record<PlatformKey, AppDownload>>
@@ -115,73 +114,6 @@ export const apps: AppProduct[] = [
       linux: { url: latest('disk-utility', 'disk-utility-x86_64.AppImage'), format: 'AppImage', arch: 'x86_64', size: '21 MB' },
       windows: { url: latest('disk-utility', 'disk-utility-x64.exe'), format: '.exe', arch: 'x64', size: '19 MB' },
       macos: { url: latest('disk-utility', 'disk-utility-universal.dmg'), format: '.dmg', arch: 'Universal', size: '26 MB' },
-    },
-  },
-  {
-    slug: 'settings',
-    icon: 'settings',
-    tile: 'bg-brand-blue/35',
-    version: '0.1.2',
-    screenshot: '/screenshots/settings.webp',
-    docsHref: '/docs/users/settings',
-    sourceUrl: 'https://gitlab.com/abstract/settings',
-    downloads: {
-      linux: { url: latest('settings', 'abstract-settings-x86_64.apk'), format: 'Alpine APK', arch: 'x86_64, aarch64', size: '9 MB' },
-    },
-    sbom: {
-      url: latest('settings', 'settings.cdx.json'),
-      format: 'CycloneDX',
-      specVersion: '1.6',
-      generated: '2026-12-08',
-    },
-  },
-  {
-    slug: 'marker',
-    icon: 'notebook-pen',
-    tile: 'bg-brand-sun/30',
-    version: '0.1.0',
-    screenshot: '/screenshots/marker.webp',
-    sourceUrl: 'https://gitlab.com/abstract/marker',
-    downloads: {
-      linux: { url: latest('marker', 'marker-x86_64.AppImage'), format: 'AppImage', arch: 'x86_64, aarch64', size: '12 MB' },
-      macos: { url: latest('marker', 'marker-universal.dmg'), format: '.dmg', arch: 'Universal', size: '17 MB' },
-      android: { url: 'https://f-droid.org/packages/org.abstractos.marker/', format: 'F-Droid' },
-    },
-    sbom: {
-      url: latest('marker', 'marker.cdx.json'),
-      format: 'CycloneDX',
-      specVersion: '1.6',
-      generated: '2026-12-12',
-    },
-  },
-  {
-    slug: 'register',
-    icon: 'file-code',
-    tile: 'bg-brand-teal/25',
-    version: '0.1.0',
-    screenshot: '/screenshots/register.webp',
-    sourceUrl: 'https://gitlab.com/abstract/register',
-    downloads: {
-      linux: { url: latest('register', 'register-x86_64.AppImage'), format: 'AppImage', arch: 'x86_64, aarch64', size: '10 MB' },
-      windows: { url: latest('register', 'register-x64.msi'), format: '.msi', arch: 'x64', size: '14 MB' },
-      macos: { url: latest('register', 'register-universal.dmg'), format: '.dmg', arch: 'Universal', size: '15 MB' },
-    },
-    sbom: {
-      url: latest('register', 'register.spdx.json'),
-      format: 'SPDX',
-      specVersion: '2.3',
-      generated: '2026-12-12',
-    },
-  },
-  {
-    slug: 'review',
-    icon: 'eye',
-    tile: 'bg-brand-coral/15',
-    version: '0.1.0',
-    screenshot: '/screenshots/review.webp',
-    sourceUrl: 'https://gitlab.com/abstract/review',
-    downloads: {
-      linux: { url: latest('review', 'review-x86_64.AppImage'), format: 'AppImage', arch: 'x86_64, aarch64', size: '6 MB' },
     },
   },
 ]
