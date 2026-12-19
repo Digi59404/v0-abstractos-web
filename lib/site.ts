@@ -1,6 +1,6 @@
 /** Labels live in the language pack under `nav.<key>`. */
 export const navItems = [
-  { href: '/', key: 'home' },
+  { href: '/home', key: 'home' },
   { href: '/ethos', key: 'ethos' },
   { href: '/devices', key: 'devices' },
   { href: '/docs', key: 'docs' },

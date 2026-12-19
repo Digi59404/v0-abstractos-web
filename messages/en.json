@@ -621,5 +621,22 @@
       "empty": "No pages found.",
       "groupHeading": "{section} · {group}"
     }
+  },
+  "comingSoon": {
+    "meta": {
+      "title": "Coming soon",
+      "description": "AbstractOS, a user-first convergent Linux operating system for phone, tablet and desktop, is coming soon."
+    },
+    "eyebrow": "Coming soon",
+    "title": "One OS for every screen is <accent>almost here.</accent>",
+    "description": "AbstractOS is a user-first, convergent Linux operating system for your phone, tablet and desktop. We’re putting the finishing touches on our first release.",
+    "follow": "Follow along while we build",
+    "links": {
+      "gitlab": "GitLab",
+      "reddit": "Reddit",
+      "matrix": "Matrix",
+      "mastodon": "Mastodon"
+    },
+    "legal": "© {year} Abstract Studio"
   }
 }

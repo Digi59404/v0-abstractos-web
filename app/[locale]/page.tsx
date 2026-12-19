@@ -1,20 +1,16 @@
-import { Hero } from '@/components/home/hero'
-import { ValueProps } from '@/components/home/value-props'
-import { ScreenshotGallery } from '@/components/home/screenshot-gallery'
-import { Convergence } from '@/components/home/convergence'
-import { CtaBand } from '@/components/site/cta-band'
+import type { Metadata } from 'next'
+import { ComingSoon } from '@/components/coming-soon/coming-soon'
 import { initI18n } from '@/i18n/server'
 
-export default async function HomePage({ params }: PageProps<'/[locale]'>) {
-  await initI18n(params)
+export async function generateMetadata({ params }: PageProps<'/[locale]'>): Promise<Metadata> {
+  const { m } = await initI18n(params)
+  return {
+    title: m.comingSoon.meta.title,
+    description: m.comingSoon.meta.description,
+  }
+}
 
-  return (
-    <>
-      <Hero />
-      <ValueProps />
-      <ScreenshotGallery />
-      <Convergence />
-      <CtaBand />
-    </>
-  )
+export default async function ComingSoonPage({ params }: PageProps<'/[locale]'>) {
+  await initI18n(params)
+  return <ComingSoon />
 }
