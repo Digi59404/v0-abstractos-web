@@ -2,7 +2,10 @@ import {
   BookOpenIcon,
   CodeIcon,
   CpuIcon,
+  EyeIcon,
+  FileCodeIcon,
   FolderIcon,
+  NotebookPenIcon,
   GlobeIcon,
   HardDriveIcon,
   LayersIcon,
@@ -24,6 +27,9 @@ const icons: Record<string, LucideIcon> = {
   code: CodeIcon,
   sliders: SlidersHorizontalIcon,
   cpu: CpuIcon,
+  'notebook-pen': NotebookPenIcon,
+  'file-code': FileCodeIcon,
+  eye: EyeIcon,
 }
 
 export function DocIcon({ name, className }: { name: string; className?: string }) {

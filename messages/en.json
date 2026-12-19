@@ -626,7 +626,7 @@
   "apps": {
     "meta": {
       "title": "Apps",
-      "description": "First-party AbstractOS apps — Exposition, Turbine, Files and Disk Utility — with downloads for every platform they support.",
+      "description": "First-party AbstractOS apps — Exposition, Turbine, Files, Disk Utility, Settings, Marker, Register and Review — with downloads for every platform they support.",
       "appTitle": "{name} — {tagline}"
     },
     "index": {
@@ -751,6 +751,86 @@
           {
             "title": "Cross-platform",
             "description": "Make an AbstractOS USB installer from Linux, Windows or macOS."
+          }
+        ]
+      },
+      "settings": {
+        "name": "Settings",
+        "tagline": "Every system option in one place",
+        "description": "Display, network, sound, privacy and accounts, grouped into clear panels. On a phone panels open full screen; on a tablet or desktop the list stays beside them.",
+        "screenshotAlt": "Settings app showing the Display panel with resolution, scale and night light options",
+        "features": [
+          {
+            "title": "Search anything",
+            "description": "Start typing anywhere to jump straight to an option."
+          },
+          {
+            "title": "Privacy in plain view",
+            "description": "See and revoke every app permission from a single panel."
+          },
+          {
+            "title": "Scriptable",
+            "description": "Open any panel or search from the terminal with abstract-settings."
+          }
+        ]
+      },
+      "marker": {
+        "name": "Marker",
+        "tagline": "Markdown notes that stay plain text",
+        "description": "Write in Markdown with a live preview, organise notes into notebooks, and keep everything as ordinary .md files you can open anywhere.",
+        "screenshotAlt": "Marker showing a Markdown note beside its rendered preview",
+        "features": [
+          {
+            "title": "Live preview",
+            "description": "Edit the source and see the rendered note side by side."
+          },
+          {
+            "title": "Just files",
+            "description": "Notes are plain .md files in a folder you choose, with no lock-in."
+          },
+          {
+            "title": "Checklists that work",
+            "description": "Tick off tasks in the preview and Marker updates the Markdown."
+          }
+        ]
+      },
+      "register": {
+        "name": "Register",
+        "tagline": "A fast, focused text editor",
+        "description": "Open anything from a quick note to a Vala project. Register starts instantly, highlights dozens of languages and stays out of your way.",
+        "screenshotAlt": "Register editing Vala source code with a file tree and tabs",
+        "features": [
+          {
+            "title": "Instant start",
+            "description": "Opens in a blink, even with large files."
+          },
+          {
+            "title": "Syntax highlighting",
+            "description": "Dozens of languages, with first-class support for Vala and Meson."
+          },
+          {
+            "title": "Project sidebar",
+            "description": "Browse a folder and switch between files with tabs."
+          }
+        ]
+      },
+      "review": {
+        "name": "Review",
+        "tagline": "Quick previews for any file",
+        "description": "Press Space on a file to see it instantly: photos, PDFs, documents, video and code, without opening a full app.",
+        "screenshotAlt": "Review previewing a landscape photo over the Files app",
+        "features": [
+          {
+            "title": "Press Space",
+            "description": "Preview the selected file from Files without leaving your place."
+          },
+          {
+            "title": "Many formats",
+            "description": "Images, PDFs, office documents, audio, video and source code."
+          },
+          {
+            "title": "Flip through",
+            "description": "Use the arrow keys to move between neighbouring files."
           }
         ]
       }

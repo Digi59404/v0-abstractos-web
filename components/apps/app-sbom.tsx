@@ -68,10 +68,12 @@ export function AppSbom({ app }: { app: AppProduct }) {
             <ArrowUpRightIcon data-icon="inline-end" />
             <span className="sr-only">{p.newTab}</span>
           </Link>
-          <Link href={app.docsHref} className={cn(buttonVariants({ size: 'lg', variant: 'ghost' }), 'h-11 rounded-full')}>
-            <BookOpenIcon data-icon="inline-start" />
-            {p.docs}
-          </Link>
+          {app.docsHref && (
+            <Link href={app.docsHref} className={cn(buttonVariants({ size: 'lg', variant: 'ghost' }), 'h-11 rounded-full')}>
+              <BookOpenIcon data-icon="inline-start" />
+              {p.docs}
+            </Link>
+          )}
         </div>
       </div>
     </section>
